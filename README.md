@@ -9,7 +9,7 @@ Jogue com até **2 contas** na mesma janela, cada uma isolada (login e sessão s
 Baixe o instalador mais recente na página de **[Releases](https://github.com/suportegtsolucoes-lgtm/LooteraXP/releases/latest)** — arquivo `LooteraXP-Setup-x.y.z.exe`, Windows 10/11 64 bits.
 
 - Instala por usuário, sem precisar de administrador.
-- Atualiza sozinho: o app verifica novas versões neste repositório e instala ao fechar.
+- Atualização manual: o app avisa na barra lateral quando há versão nova; você clica em Atualizar, acompanha o download e escolhe instalar agora ou depois.
 - O Windows pode mostrar um aviso do SmartScreen na primeira instalação (o instalador ainda não tem assinatura de código): clique em **Mais informações → Executar assim mesmo**. O SHA-256 de cada instalador é publicado nas notas da release.
 
 ## O que ele faz
@@ -34,4 +34,4 @@ Termos de uso e política de privacidade completos estão dentro do app, em **Co
 
 ## Suporte
 
-Achou um problema? Use o botão Debug do app para copiar o log e envie para a equipe do LooteraXP (suporte.gtsolucoes@gmail.com). Este repositório guarda apenas as releases oficiais e este README.
+Achou um problema? Use o botão Debug do app para copiar o log e envie para a equipe do Lootera. Este repositório guarda apenas as releases oficiais e este README.
