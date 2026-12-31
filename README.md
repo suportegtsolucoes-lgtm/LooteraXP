@@ -1,1 +1,37 @@
 # LooteraXP
+
+Cliente desktop gratuito para o [Lootera](https://lootera.net), feito pela GT Soluções.
+
+Jogue com até **2 contas** na mesma janela, cada uma isolada (login e sessão separados), com layouts lado a lado, cima/baixo ou uma conta em tela cheia.
+
+## Download
+
+Baixe o instalador mais recente na página de **[Releases](https://github.com/suportegtsolucoes-lgtm/LooteraXP/releases/latest)** — arquivo `LooteraXP-Setup-x.y.z.exe`, Windows 10/11 64 bits.
+
+- Instala por usuário, sem precisar de administrador.
+- Atualiza sozinho: o app verifica novas versões neste repositório e instala ao fechar.
+- O Windows pode mostrar um aviso do SmartScreen na primeira instalação (o instalador ainda não tem assinatura de código): clique em **Mais informações → Executar assim mesmo**. O SHA-256 de cada instalador é publicado nas notas da release.
+
+## O que ele faz
+
+- **Até 2 contas** simultâneas, sessões totalmente isoladas.
+- **Economy Mode (ECO)**: painel leve com XP/h, Raw XP, profit, stamina, hunt, bestiário e vida/mana enquanto o personagem caça offline — economizando CPU, memória e GPU. O ECO só **lê** a tela da sua própria conta: sair do jogo e escolher continuar caçando é sempre uma ação manual sua. **Sem automação, sem bot.**
+- **Grimório**: histórico de caçadas por hunt, ranking de XP/h e profit/h e bestiário automático das criaturas mortas.
+- **Atualizações do servidor** direto do [lootera.net/news](https://lootera.net/news).
+- Português e inglês, zoom por conta, ocultar nomes, tela cheia e barra lateral recolhível.
+
+## Gratuito, com doações voluntárias
+
+O LooteraXP é **gratuito, sem mensalidade e sem nada travado**. Se ele te ajuda e você quiser apoiar o desenvolvimento, o botão **Doar** dentro do app copia a chave Pix. Doação é voluntária, não compra vantagem nem recurso, e não tem estorno — doe só se quiser e puder.
+
+## Privacidade
+
+- **Tudo fica no seu computador**: contas, sessões, configurações e Grimório são dados locais. Sem telemetria, sem analytics, sem servidor nosso coletando dados.
+- A rede do app é só o necessário: o jogo (`lootera.net`), as notícias do servidor, o login (incl. Google) e a checagem de atualização neste GitHub.
+- O botão **Debug** copia um log técnico para você enviar ao suporte quando quiser — ele não contém senhas nem credenciais.
+
+Termos de uso e política de privacidade completos estão dentro do app, em **Configurações → Documentos**.
+
+## Suporte
+
+Achou um problema? Use o botão Debug do app para copiar o log e envie para a equipe do Lootera. Este repositório guarda apenas as releases oficiais e este README.
