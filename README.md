@@ -34,4 +34,4 @@ Termos de uso e política de privacidade completos estão dentro do app, em **Co
 
 ## Suporte
 
-Achou um problema? Use o botão Debug do app para copiar o log e envie para a equipe do Lootera. Este repositório guarda apenas as releases oficiais e este README.
+Achou um problema? Use o botão Debug do app para copiar o log e envie para a equipe do LooteraXP (suporte.gtsolucoes@gmail.com). Este repositório guarda apenas as releases oficiais e este README.
