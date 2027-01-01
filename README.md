@@ -1,6 +1,8 @@
 # LooteraXP
 
-Cliente desktop gratuito para o [Lootera](https://lootera.net), feito pela GT Soluções.
+Cliente desktop gratuito para jogar o [Lootera](https://lootera.net), feito pela GT Soluções.
+
+> **Aviso importante:** o LooteraXP é um aplicativo **independente, feito por fã/usuário/jogador**, para jogadores. Ele **não tem nenhuma relação, afiliação, parceria ou endosso do lootera.net** nem da equipe do Lootera. É um cliente de terceiros que apenas abre o site do jogo em janela própria.
 
 Jogue com até **2 contas** na mesma janela, cada uma isolada (login e sessão separados), com layouts lado a lado, cima/baixo ou uma conta em tela cheia.
 
@@ -26,7 +28,7 @@ O LooteraXP é **gratuito, sem mensalidade e sem nada travado**. Se ele te ajuda
 
 ## Privacidade
 
-- **Tudo fica no seu computador**: contas, sessões, configurações e Grimório são dados locais. Sem telemetria, sem analytics, sem servidor nosso coletando dados.
+- **Tudo fica no seu computador**: contas, sessões, configurações e Grimório são dados locais. Sem analytics e sem coleta de dados de usuário. O contador de pessoas com o app aberto usa presença totalmente anônima (código aleatório temporário, sem nome, conta ou IP gravado).
 - A rede do app é só o necessário: o jogo (`lootera.net`), as notícias do servidor, o login (incl. Google) e a checagem de atualização neste GitHub.
 - O botão **Debug** copia um log técnico para você enviar ao suporte quando quiser — ele não contém senhas nem credenciais.
 
